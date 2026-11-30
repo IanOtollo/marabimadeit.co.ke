@@ -9,20 +9,21 @@ const body = Jost({ subsets: ["latin"], variable: "--font-body", display: "swap"
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Websites, E-commerce, Software, CRM & ERP`, template: `%s | ${site.name}` },
+  title: { default: `Zoho Implementors in Nairobi, Kenya | ${site.name}`, template: `%s | ${site.name}` },
   description:
-    "Marabi Made It is a modern studio building websites, e-commerce stores, custom software and CRM/ERP systems.",
+    "Zoho implementors in Nairobi, Kenya. Marabi Made It sets up Zoho CRM, Books, Inventory and Zoho One, and also builds websites, e-commerce stores and custom software.",
+  keywords: ["Zoho implementors Kenya", "Zoho implementation Nairobi", "Zoho CRM Kenya", "Zoho Books Kenya", "Zoho One implementation", "Zoho consultant Nairobi", "websites Nairobi", "e-commerce Kenya", "custom software Kenya"],
   alternates: { canonical: "/" },
   applicationName: site.name,
   openGraph: {
     title: site.name,
-    description: "Modern websites, e-commerce, software and CRM/ERP.",
+    description: "Zoho implementation, websites, e-commerce and software.",
     type: "website",
     locale: "en_KE",
     siteName: site.name,
     url: "/",
   },
-  twitter: { card: "summary_large_image", title: site.name, description: "Modern websites, e-commerce, software and CRM/ERP." },
+  twitter: { card: "summary_large_image", title: site.name, description: "Zoho implementation, websites, e-commerce and software." },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
 };
 

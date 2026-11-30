@@ -271,7 +271,7 @@ export function SoftwareWorld() {
       <Section className="pt-12 md:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
           <Reveal>
-            <p className="font-display text-6xl tracking-tighter text-primary sm:text-7xl">03</p>
+            <p className="font-display text-6xl tracking-tighter text-primary sm:text-7xl">04</p>
             <Eyebrow>Custom Software</Eyebrow>
             <h1 className="text-5xl tracking-tighter sm:text-6xl lg:text-7xl">Idea to <span className="text-primary">shipped.</span></h1>
             <p className="mt-8 max-w-xl text-lg text-muted-foreground">{s.intro}</p>

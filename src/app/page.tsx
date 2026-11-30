@@ -2,6 +2,7 @@ import { doors, site } from "@/data/site";
 import { Hero } from "@/components/sections/Hero";
 import { CharacterIntro } from "@/components/sections/CharacterIntro";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
+import { ZohoBand } from "@/components/sections/ZohoBand";
 import { Process } from "@/components/sections/Process";
 import { Partners } from "@/components/sections/Partners";
 import { ClosingCta } from "@/components/sections/ClosingCta";
@@ -16,6 +17,7 @@ export default function Home() {
     email: site.email,
     slogan: site.tagline.replace(".", ""),
     areaServed: "KE",
+    knowsAbout: ["Zoho implementation", "Zoho CRM", "Zoho Books", "Zoho Inventory", "Zoho One", "Deluge scripting"],
     address: { "@type": "PostalAddress", addressLocality: "Nairobi", addressCountry: "KE" },
     makesOffer: doors.map((d) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: d.title } })),
   };
@@ -25,6 +27,7 @@ export default function Home() {
       <Hero />
       <CharacterIntro />
       <ServicesGrid />
+      <ZohoBand />
       <Process />
       <Partners />
       <ClosingCta />

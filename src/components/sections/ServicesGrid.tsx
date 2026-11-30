@@ -139,7 +139,7 @@ export function ServicesGrid({ heading = true }: { heading?: boolean }) {
             <h2 className="max-w-3xl text-4xl sm:text-5xl lg:text-6xl">Four services. One studio.</h2>
             <MarabiHint topic="overview" label="Ask Marabi what we do" />
           </div>
-          <p className="mt-6 max-w-2xl text-lg text-muted-foreground">Websites, e-commerce, software and CRM/ERP, each built end to end by the same two people.</p>
+          <p className="mt-6 max-w-2xl text-lg text-muted-foreground">Websites, e-commerce, software and Zoho implementation, each built end to end by the same two people.</p>
         </Reveal>
       )}
       <ul className={cn(heading && "mt-12")}>

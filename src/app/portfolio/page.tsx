@@ -7,7 +7,7 @@ import { MarabiHint } from "@/components/bot/MarabiHint";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Projects delivered by Marabi Made It across websites, e-commerce, software and CRM/ERP: live sites to visit, and private systems described in words.",
+  description: "Projects delivered by Marabi Made It across Zoho implementation, websites, e-commerce and software: live sites to visit, and private systems described in words.",
   alternates: { canonical: "/portfolio" },
 };
 

@@ -38,7 +38,7 @@ export const terms: LegalDoc = {
   slug: "terms",
   title: "Terms of Service",
   summary: "The rules for using this website and the foundation for every project we undertake.",
-  intro: `These Terms of Service ("Terms") govern your access to and use of ${D} and form the foundation of every agreement between you and ${N} ("we", "us", "our"). We are a studio based in ${L}, led by our founder Aineah Marabi and co-founder Ian Otollo, that designs and builds websites, e-commerce stores, custom software, and CRM and ERP systems. Please read these Terms carefully. By using the Site you agree to be bound by them.`,
+  intro: `These Terms of Service ("Terms") govern your access to and use of ${D} and form the foundation of every agreement between you and ${N} ("we", "us", "our"). We are a studio based in ${L}, led by our founder Aineah Marabi and co-founder Ian Otollo, that designs and builds websites, e-commerce stores, custom software, and implements Zoho. Please read these Terms carefully. By using the Site you agree to be bound by them.`,
   glance: [
     "These Terms cover your use of this website. For project work they apply together with a signed proposal and our Engagement & Payment Terms.",
     "No contract for services exists until you accept a written proposal and pay any deposit it requires. Enquiries and quotes alone do not bind either of us.",

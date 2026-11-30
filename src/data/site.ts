@@ -90,8 +90,18 @@ export type Door = {
 
 export const doors: Door[] = [
   {
-    id: "websites",
+    id: "zoho-implementation",
     index: "01",
+    title: "Zoho Implementation",
+    kicker: "Zoho CRM, Books, Inventory, One and more",
+    blurb:
+      "We implement Zoho so customers, stock, invoicing and reporting live in one system, configured around how your team works and trained to use it.",
+    points: ["Process mapping & requirements", "Zoho CRM, Books, Inventory & Zoho One", "Deluge scripting & custom functions", "Data migration & clean-up", "Training & ongoing support"],
+    accent: "secondary",
+  },
+  {
+    id: "websites",
+    index: "02",
     title: "Websites & Portfolios",
     kicker: "Marketing sites, brand sites, portfolios",
     blurb:
@@ -101,7 +111,7 @@ export const doors: Door[] = [
   },
   {
     id: "ecommerce",
-    index: "02",
+    index: "03",
     title: "E-commerce",
     kicker: "Stores that take M-Pesa and cards",
     blurb:
@@ -111,23 +121,13 @@ export const doors: Door[] = [
   },
   {
     id: "software",
-    index: "03",
+    index: "04",
     title: "Custom Software",
     kicker: "Web apps, portals, APIs, automation",
     blurb:
       "Bespoke tools for the work your business actually does. Scoped tightly, shipped in increments, documented so you are never locked in.",
     points: ["Product scoping & prototypes", "Web and mobile-first apps", "APIs and integrations", "Automation of manual workflows", "Maintenance & support plans"],
     accent: "primary",
-  },
-  {
-    id: "crm-erp",
-    index: "04",
-    title: "CRMs & ERPs",
-    kicker: "Sales, finance, inventory, operations",
-    blurb:
-      "Implementations and custom builds that put customers, stock, invoicing and reporting in one system, with your team trained to use it.",
-    points: ["Process mapping & requirements", "Zoho and custom implementations", "Data migration & clean-up", "Reporting dashboards", "Training & ongoing support"],
-    accent: "secondary",
   },
 ];
 
@@ -246,21 +246,21 @@ export const services: Record<string, ServiceDetail> = {
       { q: "Will it work on poor connections?", a: "We design for it: light payloads, caching and offline-tolerant behaviour where it matters to your users." },
     ],
   },
-  "crm-erp": {
-    slug: "crm-erp",
-    headline: "One system for customers, stock and money.",
+  "zoho-implementation": {
+    slug: "zoho-implementation",
+    headline: "Zoho, set up properly for how you work.",
     intro:
-      "When sales lives in one tool, invoices in another and stock in a spreadsheet, nobody sees the whole business. We implement and extend CRM and ERP systems, from Zoho to custom builds, so that leads, orders, inventory, billing and reporting finally talk to each other.",
-    who: "Growing companies, distributors, service firms and institutions that have outgrown spreadsheets and disconnected apps.",
+      "When sales lives in one tool, invoices in another and stock in a spreadsheet, nobody sees the whole business. We implement Zoho (CRM, Books, Inventory, Zoho One and the apps around them) and extend it with Deluge scripting and integrations, so that leads, orders, inventory, billing and reporting finally talk to each other.",
+    who: "Growing companies, real estate firms, distributors, service firms and institutions that have outgrown spreadsheets and disconnected apps.",
     deliverables: [
       { title: "Process mapping", text: "We map how work really flows between sales, operations and finance, and design the system around it, not the other way round." },
-      { title: "Implementation & configuration", text: "Modules, pipelines, roles, approvals and automations configured on Zoho or another suitable platform, or built custom." },
+      { title: "Implementation & configuration", text: "Modules, pipelines, roles, approvals and automations configured on Zoho, with custom functions in Deluge where the standard setup stops short." },
       { title: "Data migration", text: "Clean-up, de-duplication and import of customers, products and history from spreadsheets and legacy systems, with verification." },
       { title: "Integrations", text: "Accounting, M-Pesa, e-commerce, email, WhatsApp and SMS connected so data is entered once." },
       { title: "Dashboards & reporting", text: "Live views of pipeline, stock, receivables and performance for owners, managers and staff." },
       { title: "Training & adoption", text: "Role-based training and documentation, plus post-launch support so the team actually uses the system." },
     ],
-    stack: ["Zoho CRM / Books / Inventory", "Custom Node.js & PostgreSQL builds", "Zoho Deluge & APIs", "Power-user dashboards", "M-Pesa & SMS integrations"],
+    stack: ["Zoho CRM", "Zoho Books", "Zoho Inventory", "Zoho One", "Zoho Creator", "Deluge & Zoho APIs", "M-Pesa & SMS integrations"],
     outcomes: [
       { stat: "1", label: "Version of the truth across departments" },
       { stat: "-70%", label: "Typical drop in manual re-entry after automation" },
@@ -273,7 +273,7 @@ export const services: Record<string, ServiceDetail> = {
       { name: "Train & go live", duration: "Phase 4", text: "Role-based training, a parallel-run period and supported go-live." },
     ],
     faqs: [
-      { q: "Do we need Zoho, or a custom system?", a: "Many businesses are best served by configuring an established platform. We recommend custom only when your process is genuinely unusual. We will tell you plainly which is cheaper in the long run." },
+      { q: "Which Zoho apps do we need?", a: "It depends on how you sell, stock and invoice. Some teams need only CRM and Books, others the full Zoho One suite. We map your process first and recommend the smallest set that does the job, so you do not pay for apps you will not use." },
       { q: "What happens to our existing data?", a: "We audit it, clean it, migrate it, and reconcile the totals with you so you can trust the new system from day one." },
       { q: "Will staff resist the change?", a: "Adoption is the real project. We involve users early, train by role, and stay close through the first weeks after launch." },
       { q: "Can it connect to our accounting?", a: "Yes. We integrate with Zoho Books and other accounting tools so invoices, payments and stock movements post automatically." },
@@ -296,7 +296,7 @@ export const timeline = [
   { date: "The spark", title: "Two brothers, one habit", text: "Building things was always the career plan. It began as how we spent our evenings: one writing code, one asking whether anyone would use it." },
   { date: "First builds", title: "Learning in public", text: "Small sites and tools for people we knew, each one teaching us what clients actually need versus what they ask for." },
   { date: "The shift", title: "From projects to a practice", text: "We stopped treating work as one-offs and started building repeatable process: discovery, design, delivery, support." },
-  { date: "The studio", title: "Marabi Made It", text: "Under one name, with one standard. Websites, e-commerce, software and CRM/ERP, each as its own service." },
+  { date: "The studio", title: "Marabi Made It", text: "Under one name, with one standard. Websites, e-commerce, software and Zoho implementation, each as its own service." },
   { date: "2026", title: "Today", text: "Every project we ship carries our name as its signature, and we stand behind it." },
 ];
 

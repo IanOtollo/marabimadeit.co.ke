@@ -321,7 +321,7 @@ export function EcommerceWorld() {
       <Section className="pt-12 md:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
-            <p className="font-display text-6xl tracking-tighter text-secondary sm:text-7xl">02</p>
+            <p className="font-display text-6xl tracking-tighter text-secondary sm:text-7xl">03</p>
             <Eyebrow>E-commerce</Eyebrow>
             <h1 className="text-5xl tracking-tighter sm:text-6xl lg:text-7xl">From <span className="text-secondary">tap</span> to delivered.</h1>
             <p className="mt-8 max-w-xl text-lg text-muted-foreground">{s.intro}</p>

@@ -168,7 +168,7 @@ export const softwareArtifacts: Record<string, string> = {
   "Maintenance & evolution": "Monthly health report + roadmap",
 };
 
-/* ───────────────────────── CRM / ERP ───────────────────────── */
+/* ───────────────────────── Zoho Implementation ───────────────────────── */
 
 export const funnelStages = [
   { label: "Leads", n: 128 },
@@ -178,11 +178,11 @@ export const funnelStages = [
 ];
 
 export const crmModules = [
-  { id: "sales", name: "Sales", does: "Pipeline, quotes, follow-up reminders and a full history of every conversation with each customer.", replaces: "WhatsApp threads, notebooks and memory", feeds: "Quotes become invoices in Finance with one click." },
-  { id: "inventory", name: "Inventory", does: "Stock by location, reorder points, purchase orders and batch or serial tracking where it matters.", replaces: "The stock spreadsheet that is always a week out of date", feeds: "Sales sees live availability; Finance sees stock value." },
-  { id: "finance", name: "Finance", does: "Invoicing, payments, bills, receivables ageing and M-Pesa reconciliation, posted automatically.", replaces: "Re-typing sales into accounting software", feeds: "Reports reads revenue, margin and cash position directly." },
-  { id: "ops", name: "People & Ops", does: "Tasks, approvals, leave, assets and service tickets, routed to whoever owns the next step.", replaces: "Approval by whoever you can catch in the corridor", feeds: "Approvals unlock purchases and payments in the other modules." },
-  { id: "reports", name: "Reports", does: "Live dashboards for owners, managers and staff, scheduled to land in inboxes before Monday meetings.", replaces: "Month-end scramble to assemble numbers", feeds: "Every figure drills down to the record behind it." },
+  { id: "sales", name: "CRM", does: "Pipeline, quotes, follow-up reminders and a full history of every conversation with each customer.", replaces: "WhatsApp threads, notebooks and memory", feeds: "Quotes become invoices in Books with one click." },
+  { id: "inventory", name: "Inventory", does: "Stock by location, reorder points, purchase orders and batch or serial tracking where it matters.", replaces: "The stock spreadsheet that is always a week out of date", feeds: "CRM sees live availability; Books sees stock value." },
+  { id: "finance", name: "Books", does: "Invoicing, payments, bills, receivables ageing and M-Pesa reconciliation, posted automatically.", replaces: "Re-typing sales into accounting software", feeds: "Analytics reads revenue, margin and cash position directly." },
+  { id: "ops", name: "People", does: "Tasks, approvals, leave, assets and service tickets, routed to whoever owns the next step.", replaces: "Approval by whoever you can catch in the corridor", feeds: "Approvals unlock purchases and payments in the other Zoho apps." },
+  { id: "reports", name: "Analytics", does: "Live dashboards for owners, managers and staff, scheduled to land in inboxes before Monday meetings.", replaces: "Month-end scramble to assemble numbers", feeds: "Every figure drills down to the record behind it." },
 ];
 
 export const crmLedger: Record<string, { before: string; after: string }> = {

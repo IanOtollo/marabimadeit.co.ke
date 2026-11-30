@@ -9,7 +9,7 @@ export const scopeOptions: Record<ServiceId, string[]> = {
   websites: ["Up to 10 pages", "More than 10 pages", "Edit content myself", "Bookings or forms", "More than one language", "SEO", "Brand identity and design"],
   ecommerce: ["M-Pesa payments", "Card payments", "Delivery zones", "Stock sync with a shop or POS", "A small range", "A large range"],
   software: ["Different user roles", "Dashboards and reports", "Integrations", "Mobile app", "Workflow automation", "Moving data from an old system"],
-  "crm-erp": ["Sales and CRM", "Inventory and purchasing", "Finance and invoicing", "Data migration", "Staff training", "A custom module"],
+  "zoho-implementation": ["Sales and CRM", "Inventory and purchasing", "Finance and invoicing", "Data migration", "Staff training", "A custom module"],
   unsure: [],
 };
 
@@ -22,7 +22,7 @@ export const examples: Record<ServiceId, string> = {
   websites: "We are a law firm in Westlands. We need a site that explains our practice areas and lets clients book a consultation.",
   ecommerce: "I sell handmade leather bags on Instagram and want a store where customers pay with M-Pesa and choose delivery to their area.",
   software: "Our team tracks field visits on spreadsheets. We need a simple app where staff log visits and managers see a weekly report.",
-  "crm-erp": "Our sales, stock and invoices live in three different places. We want them in one system and our data cleaned and moved across.",
+  "zoho-implementation": "Our sales, stock and invoices live in three different places. We want them in one system and our data cleaned and moved across.",
   unsure: "Tell us the problem or the goal in your own words. We will suggest the right approach on our first call.",
 };
 
@@ -82,7 +82,7 @@ export function validate(d: BriefData): Record<string, string> {
 
 const GUESS: [ServiceId, RegExp][] = [
   ["ecommerce", /\b(shop|store|e-?commerce|sell|selling|checkout|cart|products?|orders?)\b/i],
-  ["crm-erp", /\b(crm|erp|zoho|invoice|invoicing|inventory|customers?|leads?|pipeline|accounting)\b/i],
+  ["zoho-implementation", /\b(crm|erp|zoho|invoice|invoicing|inventory|customers?|leads?|pipeline|accounting)\b/i],
   ["software", /\b(app|software|portal|dashboard|platform|automation|automate|system|api)\b/i],
   ["websites", /\b(website|site|portfolio|landing|blog|web ?page|online presence)\b/i],
 ];

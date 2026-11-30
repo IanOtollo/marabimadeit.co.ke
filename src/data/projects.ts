@@ -5,7 +5,7 @@
  *   {
  *     id: "mama-rosa",             // unique, kebab-case
  *     slug: "mama-rosa-kitchen",   // reserved for a future /work/[slug] page
- *     door: "websites",            // "websites" | "ecommerce" | "software" | "crm-erp"
+ *     door: "websites",            // "websites" | "ecommerce" | "software" | "zoho-implementation"
  *     title: "Online ordering and menu site",
  *     client: "Mama Rosa's Kitchen",
  *     year: 2025,
@@ -22,7 +22,7 @@
  * Serial numbers (001, 002, ...) are assigned automatically: oldest year first, then `order`.
  */
 
-export type DoorId = "websites" | "ecommerce" | "software" | "crm-erp";
+export type DoorId = "websites" | "ecommerce" | "software" | "zoho-implementation";
 
 export type Project = {
   id: string;

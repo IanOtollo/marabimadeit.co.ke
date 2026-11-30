@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { doors, site } from "@/data/site";
 
 // Fixed date so crawlers see real change signals, not a new timestamp on every request.
-const lastModified = new Date("2026-11-08");
+const lastModified = new Date("2026-11-30");
 
 const legal = ["/terms", "/privacy", "/cookies", "/engagement", "/acceptable-use", "/security", "/accessibility", "/licenses"];
 
@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", 1, "weekly"),
     entry("/services", 0.9, "monthly"),
-    ...doors.map((d) => entry(`/services/${d.id}`, 0.8, "monthly")),
+    ...doors.map((d) => entry(`/services/${d.id}`, d.id === "zoho-implementation" ? 0.9 : 0.8, d.id === "zoho-implementation" ? "weekly" : "monthly")),
     entry("/portfolio", 0.8, "monthly"),
     entry("/start", 0.8, "yearly"),
     entry("/contact", 0.7, "yearly"),

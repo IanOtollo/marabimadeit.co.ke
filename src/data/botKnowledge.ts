@@ -5,7 +5,7 @@ export type Topic = {
   short: string; // one-line bubble when the bot rushes to a section
   answer: string; // fuller chat answer
   follow: string[]; // follow-up topic ids
-  door?: "websites" | "ecommerce" | "software" | "crm-erp";
+  door?: "websites" | "ecommerce" | "software" | "zoho-implementation";
   link?: { href: string; label: string };
 };
 
@@ -44,15 +44,15 @@ export const topics: Topic[] = [
     link: { href: "/services/software", label: "See Custom software" },
   },
   {
-    id: "crm-erp",
-    title: "CRM & ERP",
+    id: "zoho-implementation",
+    title: "Zoho Implementation",
     keywords: ["crm", "erp", "zoho", "sales pipeline", "invoicing", "inventory system", "operations", "migration", "customers", "leads", "accounting"],
     short: "One system for customers, stock and money, with your team trained to actually use it.",
     answer:
-      "We implement and extend CRM and ERP systems, often on Zoho, sometimes custom. We map your process first, migrate and clean your data, connect accounting, M-Pesa and messaging, and train people by role. Adoption is the real project.",
+      "We implement Zoho: CRM, Books, Inventory, Zoho One and the apps around them, extended with Deluge scripting where needed. We map your process first, migrate and clean your data, connect accounting, M-Pesa and messaging, and train people by role. Adoption is the real project.",
     follow: ["timeline", "support"],
-    door: "crm-erp",
-    link: { href: "/services/crm-erp", label: "See CRM & ERP" },
+    door: "zoho-implementation",
+    link: { href: "/services/zoho-implementation", label: "See Zoho Implementation" },
   },
   {
     id: "process",
@@ -187,8 +187,8 @@ export const topics: Topic[] = [
     keywords: ["marabi made it", "what do you do", "what is this", "studio", "company", "services", "offer"],
     short: "A small modern studio that builds the digital side of your business.",
     answer:
-      "We design and build websites, e-commerce stores, custom software and CRM/ERP systems, and we stay on after launch to support them. The four services share one process, so you get the same standard whichever you choose.",
-    follow: ["websites", "ecommerce", "software", "crm-erp"],
+      "We design and build websites, e-commerce stores, custom software, and we implement Zoho, and we stay on after launch to support them. The four services share one process, so you get the same standard whichever you choose.",
+    follow: ["websites", "ecommerce", "software", "zoho-implementation"],
     link: { href: "/services", label: "See our services" },
   },
   {
@@ -244,7 +244,7 @@ export const topics: Topic[] = [
     keywords: ["which service", "what service", "which one", "not sure", "unsure", "which do i need", "what do i need", "choose"],
     short: "Pick the closest one. If you are unsure, choose Not sure yet.",
     answer:
-      "Need people to find and trust you online: Websites. Selling products and taking payments: E-commerce. A process that off-the-shelf tools cannot handle: Custom software. Customers, stock and invoices scattered across tools: CRM and ERP. If it is a mix, or you are not sure, choose Not sure yet and describe the goal. We will suggest the right approach on the first call.",
+      "Need people to find and trust you online: Websites. Selling products and taking payments: E-commerce. A process that off-the-shelf tools cannot handle: Custom software. Customers, stock and invoices scattered across tools: Zoho implementation. If it is a mix, or you are not sure, choose Not sure yet and describe the goal. We will suggest the right approach on the first call.",
     follow: ["formwrite", "formnext", "websites"],
   },
   {
@@ -290,11 +290,11 @@ export const byId = (id: string) => topics.find((t) => t.id === id);
 
 /** Mid-depth detail for the double-tap and "?" explanations: what it covers, what you get, what to know. */
 export const details: Record<string, string[]> = {
-  overview: ["Two brothers lead every project, from the first call to launch and beyond.", "Websites, online stores, custom software and CRM/ERP all come from the same hands.", "Based in Nairobi, working across Kenya and further afield."],
+  overview: ["Two brothers lead every project, from the first call to launch and beyond.", "Websites, online stores, custom software and Zoho implementation all come from the same hands.", "Based in Nairobi, working across Kenya and further afield."],
   websites: ["Covers strategy, design, build, SEO and launch in one process.", "You get a fast, mobile-first site, content you can edit, and a recorded handover.", "Timing is flexible and agreed in your proposal."],
   ecommerce: ["Covers the storefront, checkout, delivery rules and an admin for orders and stock.", "You get a store your team can run, with one stock count across channels.", "Payment fees are charged by the providers, not by us."],
   software: ["Covers web apps, portals, APIs and automations, scoped in phases.", "You commit one step at a time and see working demos as we go.", "You own the code and documentation at the end."],
-  "crm-erp": ["Covers process mapping, set-up (often Zoho), data migration, integrations and training.", "You get customers, stock and invoicing in one system your team will actually use.", "Adoption is the real project, so training and support are part of the plan."],
+  "zoho-implementation": ["Covers process mapping, Zoho set-up, data migration, integrations and training.", "You get customers, stock and invoicing in one system your team will actually use.", "Adoption is the real project, so training and support are part of the plan."],
   process: ["Each stage ends with something you can see and a decision that is yours.", "Nothing is built before you have signed off the design.", "The process page walks through every stage in order."],
   timeline: ["We will not promise a number of weeks we cannot keep.", "Content and feedback arriving quickly is what speeds a project up most.", "If anything shifts, you hear it from us early."],
   mpesa: ["Built on Safaricom's Daraja API and tested with real transactions before launch.", "Every payment reconciles to its order automatically, with receipts your accountant can use.", "Card payments run alongside through a licensed gateway."],
@@ -305,7 +305,7 @@ export const details: Record<string, string[]> = {
   ian: ["Co-founder who builds alongside Aineah.", "Front-end craft, integrations and the details that make a build feel finished.", "His ability card and story are on the about page."],
   team: ["You work directly with them, not with an account manager.", "Aineah leads the engineering and architecture; Ian builds alongside him.", "The about page has their introductions and ability cards."],
   location: ["Reach us on WhatsApp, by call or by email.", "We'll get back to you.", "A first call carries no obligation."],
-  work: ["Public sites open live; private systems such as point-of-sale are described in words only, to protect the business.", "Filter by service to see just websites, stores, software or CRM and ERP.", "Ask us for references on anything similar to yours."],
+  work: ["Public sites open live; private systems such as point-of-sale are described in words only, to protect the business.", "Filter by service to see just websites, stores, software or Zoho implementation.", "Ask us for references on anything similar to yours."],
   security: ["MFA on admin accounts, backups and regular patching.", "An NDA is signed before you share anything sensitive.", "Our Security page explains how to report a vulnerability to us."],
   start: ["A short page of four sections: about you, the project, scope and timing, and notes.", "Five details are required; everything else is optional.", "We'll get back to you, then arrange a first call."],
   quote: ["A short call to understand your scope.", "A written quote that fits what you actually need.", "Third-party costs such as domains and SMS are listed separately."],

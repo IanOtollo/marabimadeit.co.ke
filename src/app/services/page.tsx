@@ -9,15 +9,15 @@ import { MarabiHint } from "@/components/bot/MarabiHint";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Four services: websites and portfolios, e-commerce, custom software, and CRM/ERP systems, built by Marabi Made It in Nairobi.",
+  description: "Zoho implementation, websites and portfolios, e-commerce and custom software, built by Marabi Made It in Nairobi, Kenya.",
   alternates: { canonical: "/services" },
 };
 
 const compare = [
+  { id: "zoho-implementation", best: "Customers, stock and money live in different places", size: "Medium to large", team: "Analysis, config, migration, training", pick: "One view of the business" },
   { id: "websites", best: "You need to be found, trusted and contacted", size: "Compact to medium", team: "Strategy, design, build", pick: "Credibility and leads" },
   { id: "ecommerce", best: "You sell products and want M-Pesa and cards", size: "Medium to large", team: "Design, build, payments, ops", pick: "Orders and revenue" },
   { id: "software", best: "Your process does not fit an off-the-shelf tool", size: "Varies with scope", team: "Product, engineering, QA", pick: "Efficiency and control" },
-  { id: "crm-erp", best: "Customers, stock and money live in different places", size: "Medium to large", team: "Analysis, config, migration, training", pick: "One view of the business" },
 ];
 
 export default function ServicesPage() {

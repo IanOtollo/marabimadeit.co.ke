@@ -334,7 +334,7 @@ export function WebsitesWorld() {
       {/* Hero: oversized type */}
       <Section className="pb-0 pt-12 md:pt-20">
         <Reveal>
-          <p className="font-display text-6xl tracking-tighter text-primary sm:text-7xl">01</p>
+          <p className="font-display text-6xl tracking-tighter text-primary sm:text-7xl">02</p>
           <Eyebrow>Websites &amp; Portfolios</Eyebrow>
           <h1 className="font-display text-[clamp(3rem,13vw,9rem)] font-semibold leading-[0.9] tracking-tighter">
             <span className="text-outline block">Blueprint</span>

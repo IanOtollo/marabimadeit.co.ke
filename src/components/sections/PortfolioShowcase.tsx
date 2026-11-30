@@ -16,7 +16,7 @@ const blurbs: Record<DoorId, string> = {
   websites: "Sites that explain, tell stories and make the next step obvious.",
   ecommerce: "Stores that show the range, take payment and keep orders moving.",
   software: "Private systems built around how a business really runs. Shown here in words, never on screen.",
-  "crm-erp": "The platforms we implement and the brands we have delivered them with.",
+  "zoho-implementation": "The platforms we implement and the brands we have delivered them with.",
 };
 
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
@@ -125,8 +125,8 @@ function Entry({ p, i }: { p: Project; i: number }) {
 
 function CrmChapter() {
   const brands = [
-    { name: "Zoho", text: "The platform behind much of our CRM and ERP work: CRM, Books, Inventory and Deluge scripting, configured around how your team really sells, stocks and invoices.", ratio: 2.288, src: "/partners/zoho.svg" },
-    { name: "IKA360", text: "A brand we have delivered CRM and ERP work with. Details are shared on request, so we can introduce you to the right people.", ratio: 1.41, src: "/partners/ika360.svg" },
+    { name: "Zoho", text: "The platform we implement: CRM, Books, Inventory, Zoho One and Deluge scripting, configured around how your team really sells, stocks and invoices.", ratio: 2.288, src: "/partners/zoho.svg" },
+    { name: "IKA360", text: "A brand we have delivered Zoho work with. Details are shared on request, so we can introduce you to the right people.", ratio: 1.41, src: "/partners/ika360.svg" },
   ];
   return (
     <div>
@@ -158,7 +158,7 @@ function CrmChapter() {
 
 export function PortfolioShowcase() {
   const [filter, setFilter] = useState<DoorId | "all">("all");
-  const count = (id: DoorId) => (id === "crm-erp" ? zohoProjects.length : projects.filter((p) => p.door === id).length);
+  const count = (id: DoorId) => (id === "zoho-implementation" ? zohoProjects.length : projects.filter((p) => p.door === id).length);
   const chapters = doors.filter((d) => filter === "all" || d.id === filter);
 
   return (
@@ -187,7 +187,7 @@ export function PortfolioShowcase() {
               </div>
             </Reveal>
             <div className="mt-14">
-              {d.id === "crm-erp" ? (
+              {d.id === "zoho-implementation" ? (
                 <CrmChapter />
               ) : d.id === "software" ? (
                 <div className="grid gap-5 md:grid-cols-3">
@@ -203,7 +203,7 @@ export function PortfolioShowcase() {
                 </div>
               )}
             </div>
-            {d.id !== "crm-erp" && list.some((p) => p.private) && (
+            {d.id !== "zoho-implementation" && list.some((p) => p.private) && (
               <p className="mt-14 flex items-start gap-3 text-sm text-muted-foreground">
                 <Lock size={16} className="mt-0.5 shrink-0 text-primary" />
                 Systems marked private are in daily use by real businesses. We describe them and never show them, to keep those businesses safe. Ask us and we will arrange a conversation with the client.

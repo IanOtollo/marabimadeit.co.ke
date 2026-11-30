@@ -10,7 +10,7 @@ import { CtaButton } from "@/components/ui/CtaButton";
 import { cn, ease } from "@/lib/utils";
 import { CountUp } from "./shared";
 
-const s = services["crm-erp"];
+const s = services["zoho-implementation"];
 
 /* ───────────── Funnel: leads flow stage to stage ───────────── */
 
@@ -78,10 +78,10 @@ function Orbit() {
         </svg>
         <div className="absolute left-1/2 top-1/2 flex h-24 w-24 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full bg-primary text-center text-primary-foreground shadow-xl sm:h-28 sm:w-28">
           {!reduce && <span className="absolute inset-0 animate-ping rounded-full bg-primary/30" aria-hidden />}
-          <span className="relative font-display text-lg leading-tight">One<br />record</span>
+          <span className="relative font-display text-lg leading-tight">One<br />Zoho</span>
         </div>
         {crmModules.map((x, k) => (
-          <button key={x.id} onClick={() => setId(x.id)} onMouseEnter={() => setId(x.id)} onFocus={() => setId(x.id)} aria-pressed={x.id === id} aria-label={`${x.name} module`}
+          <button key={x.id} onClick={() => setId(x.id)} onMouseEnter={() => setId(x.id)} onFocus={() => setId(x.id)} aria-pressed={x.id === id} aria-label={`${x.name} app`}
             className={cn("absolute flex h-16 w-16 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border text-xs transition sm:h-20 sm:w-20 sm:text-sm", x.id === id ? "scale-110 border-primary bg-primary/15 text-primary" : "border-border bg-card hover:bg-muted")}
             style={{ left: `${pos[k].x}%`, top: `${pos[k].y}%` }}>
             {x.name}
@@ -194,14 +194,14 @@ export function CrmErpWorld() {
       <Section className="pt-12 md:pt-20">
         <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr]">
           <Reveal>
-            <p className="font-display text-6xl tracking-tighter text-secondary sm:text-7xl">04</p>
-            <Eyebrow>CRMs &amp; ERPs</Eyebrow>
-            <h1 className="text-5xl tracking-tighter sm:text-6xl lg:text-7xl">One system, <span className="text-secondary">whole business.</span></h1>
+            <p className="font-display text-6xl tracking-tighter text-secondary sm:text-7xl">01</p>
+            <Eyebrow>Zoho Implementation</Eyebrow>
+            <h1 className="text-5xl tracking-tighter sm:text-6xl lg:text-7xl">Zoho, <span className="text-secondary">set up right.</span></h1>
             <p className="mt-8 max-w-xl text-lg text-muted-foreground">{s.intro}</p>
             <p className="mt-4 max-w-xl text-sm text-muted-foreground"><span className="text-foreground">Built for: </span>{s.who}</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <CtaButton>Map my business</CtaButton>
-              <a href="#modules" className="rounded-xl border border-border bg-background px-6 py-3 transition hover:bg-muted">Explore the modules</a>
+              <a href="#modules" className="rounded-xl border border-border bg-background px-6 py-3 transition hover:bg-muted">Explore the Zoho apps</a>
             </div>
           </Reveal>
           <Reveal delay={0.1}><Funnel /></Reveal>
@@ -210,8 +210,8 @@ export function CrmErpWorld() {
 
       <Section id="modules" className="border-y border-border/50 bg-card/40">
         <Reveal>
-          <Eyebrow>The modules</Eyebrow>
-          <h2 className="mb-10 max-w-3xl text-4xl sm:text-5xl">Five modules. One record underneath.</h2>
+          <Eyebrow>The Zoho apps</Eyebrow>
+          <h2 className="mb-10 max-w-3xl text-4xl sm:text-5xl">Five Zoho apps. One record underneath.</h2>
         </Reveal>
         <Orbit />
       </Section>
@@ -254,8 +254,8 @@ export function CrmErpWorld() {
 
       <Section className="border-t border-border/50 bg-card/40">
         <Reveal>
-          <Eyebrow>Tools we use</Eyebrow>
-          <h2 className="max-w-3xl text-4xl sm:text-5xl">Platforms, configured or built.</h2>
+          <Eyebrow>What we implement</Eyebrow>
+          <h2 className="max-w-3xl text-4xl sm:text-5xl">Zoho, configured around you.</h2>
           <ul className="mt-8 flex flex-wrap gap-3">
             {s.stack.map((t, i) => (
               <li key={t} className="relative rounded-xl border border-border bg-card px-4 py-2 text-sm">
