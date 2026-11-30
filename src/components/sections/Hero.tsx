@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SquareArrowOutUpRight } from "lucide-react";
 import { SocialRow } from "@/components/ui/SocialRow";
 import { useContact } from "@/components/layout/Shell";
 import { founders, site } from "@/data/site";
@@ -26,8 +27,8 @@ export function Hero() {
         <div className="hero-in mt-8 w-full" style={{ animationDelay: "380ms" }}>
           <p className="mx-auto max-w-lg text-lg text-muted-foreground">Zoho implementors, plus websites, e-commerce and custom software, built properly by two brothers in Nairobi.</p>
           <Link href="/services/zoho-implementation" className="mx-auto mt-5 inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2 text-sm transition hover:bg-muted">
-            <span className="h-2 w-2 rounded-full bg-primary" aria-hidden />
-            Zoho CRM · Books · Inventory · One
+            <SquareArrowOutUpRight size={16} className="text-primary" aria-hidden />
+            Zoho One · Books · Inventory · CRM
           </Link>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <button
