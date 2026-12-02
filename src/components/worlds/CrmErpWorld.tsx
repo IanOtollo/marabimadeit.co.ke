@@ -8,7 +8,6 @@ import { crmLedger, crmModules, funnelStages } from "@/data/worlds";
 import { Eyebrow, Reveal, Section } from "@/components/ui/Reveal";
 import { CtaButton } from "@/components/ui/CtaButton";
 import { cn, ease } from "@/lib/utils";
-import { CountUp } from "./shared";
 
 const s = services["zoho-implementation"];
 
@@ -102,72 +101,6 @@ function Orbit() {
   );
 }
 
-/* ───────────── Dashboard ───────────── */
-
-function Spark({ pts, tone }: { pts: number[]; tone: "primary" | "secondary" }) {
-  const W = 200;
-  const H = 56;
-  const max = Math.max(...pts);
-  const min = Math.min(...pts);
-  const xy = pts.map((v, i) => [(i / (pts.length - 1)) * W, H - 6 - ((v - min) / (max - min || 1)) * (H - 12)] as const);
-  const d = xy.map(([x, y], i) => `${i ? "L" : "M"} ${x.toFixed(1)} ${y.toFixed(1)}`).join(" ");
-  const stroke = tone === "primary" ? "stroke-primary" : "stroke-secondary";
-  const fill = tone === "primary" ? "fill-primary/10" : "fill-secondary/10";
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="h-14 w-full" aria-hidden>
-      <motion.path d={`${d} L ${W} ${H} L 0 ${H} Z`} className={fill} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ duration: 1, delay: 0.8 }} />
-      <motion.path d={d} fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={stroke} initial={{ pathLength: 0 }} whileInView={{ pathLength: 1 }} viewport={{ once: true }} transition={{ duration: 1.4, ease }} />
-    </svg>
-  );
-}
-
-const KPIS = [
-  { label: "Pipeline value", n: 4200, prefix: "KES ", suffix: "K", pts: [12, 14, 13, 18, 17, 22, 25, 24, 30], tone: "primary" as const },
-  { label: "Orders this week", n: 186, prefix: "", suffix: "", pts: [20, 26, 22, 30, 28, 34, 40, 38, 46], tone: "secondary" as const },
-  { label: "Cash collected", n: 2860, prefix: "KES ", suffix: "K", pts: [8, 9, 12, 11, 15, 14, 19, 21, 24], tone: "primary" as const },
-];
-const BARS = [42, 58, 51, 70, 64, 82, 76];
-const AGEING = [{ l: "Current", w: 58, c: "bg-secondary" }, { l: "1-30 days", w: 24, c: "bg-primary" }, { l: "31-60", w: 12, c: "bg-primary/60" }, { l: "60+", w: 6, c: "bg-foreground/40" }];
-
-function Dashboard() {
-  return (
-    <div className="rounded-2xl border border-border bg-card p-4 sm:p-6">
-      <div className="grid gap-4 md:grid-cols-3">
-        {KPIS.map((k) => (
-          <div key={k.label} className="rounded-xl border border-border bg-background p-4">
-            <p className="text-xs uppercase tracking-widest text-muted-foreground">{k.label}</p>
-            <CountUp to={k.n} prefix={k.prefix} suffix={k.suffix} className={cn("mt-1 block font-display text-3xl sm:text-4xl", k.tone === "primary" ? "text-primary" : "text-secondary")} />
-            <Spark pts={k.pts} tone={k.tone} />
-          </div>
-        ))}
-      </div>
-      <div className="mt-4 grid gap-4 md:grid-cols-2">
-        <div className="rounded-xl border border-border bg-background p-4">
-          <p className="text-xs uppercase tracking-widest text-muted-foreground">Sales by day</p>
-          <div className="mt-4 flex h-32 items-end gap-2">
-            {BARS.map((h, i) => (
-              <motion.div key={i} className="flex-1 rounded-t-md bg-primary/80" initial={{ height: 0 }} whileInView={{ height: `${h}%` }} viewport={{ once: true }} transition={{ duration: 0.9, ease, delay: i * 0.08 }} />
-            ))}
-          </div>
-          <div className="mt-2 flex justify-between text-[10px] text-muted-foreground" aria-hidden>{["M", "T", "W", "T", "F", "S", "S"].map((d, i) => <span key={i} className="flex-1 text-center">{d}</span>)}</div>
-        </div>
-        <div className="rounded-xl border border-border bg-background p-4">
-          <p className="text-xs uppercase tracking-widest text-muted-foreground">Receivables ageing</p>
-          <div className="mt-6 flex h-6 overflow-hidden rounded-full">
-            {AGEING.map((a, i) => (
-              <motion.div key={a.l} className={a.c} initial={{ width: 0 }} whileInView={{ width: `${a.w}%` }} viewport={{ once: true }} transition={{ duration: 1, ease, delay: i * 0.12 }} />
-            ))}
-          </div>
-          <ul className="mt-5 grid grid-cols-2 gap-2 text-xs">
-            {AGEING.map((a) => <li key={a.l} className="flex items-center gap-2"><span className={cn("h-2.5 w-2.5 rounded-full", a.c)} />{a.l} <span className="ml-auto text-muted-foreground">{a.w}%</span></li>)}
-          </ul>
-        </div>
-      </div>
-      <p className="mt-4 text-xs text-muted-foreground">Illustrative dashboard. Every figure on yours drills down to the record behind it.</p>
-    </div>
-  );
-}
-
 /* ───────────── Phases: staircase ───────────── */
 
 function Stairs() {
@@ -214,14 +147,6 @@ export function CrmErpWorld() {
           <h2 className="mb-10 max-w-3xl text-4xl sm:text-5xl">Five Zoho apps. One record underneath.</h2>
         </Reveal>
         <Orbit />
-      </Section>
-
-      <Section>
-        <Reveal>
-          <Eyebrow>Visibility</Eyebrow>
-          <h2 className="mb-10 max-w-3xl text-4xl sm:text-5xl">Monday-morning clarity.</h2>
-        </Reveal>
-        <Dashboard />
       </Section>
 
       <Section className="border-y border-border/50 bg-card/40">
