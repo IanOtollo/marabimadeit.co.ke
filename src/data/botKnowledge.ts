@@ -259,10 +259,10 @@ export const topics: Topic[] = [
   {
     id: "formscope",
     title: "Scope and timing",
-    keywords: ["scope", "budget range", "timing", "when to start", "why budget", "why timing", "optional"],
+    keywords: ["scope", "timing", "when to start", "why timing", "optional"],
     short: "Optional, and only to help us prepare for the first call.",
     answer:
-      "The scope chips show what projects like yours usually involve, so tick what sounds right and skip the rest. Timing is flexible and agreed with you. The budget range is optional and never shown publicly: it only helps us suggest the right shape for your project.",
+      "The scope chips show what projects like yours usually involve, so tick what sounds right and skip the rest. Timing is flexible and agreed with you.",
     follow: ["formnext", "formdata", "formwrite"],
   },
   {
@@ -314,7 +314,7 @@ export const details: Record<string, string[]> = {
   formwrite: ["One or two plain sentences are enough.", "Say who it is for and what it should do, not how to build it.", "A concrete example appears under the box and changes with the service you pick."],
   formservice: ["Pick the closest one: you can change it any time before sending.", "Not sure yet is a perfectly good answer.", "We will confirm the right approach on the first call."],
   formrequired: ["Five details are required: name, phone, email, service, and a sentence about the project.", "The phone number lets us reply with a call or WhatsApp, which is faster than email.", "Everything else is optional."],
-  formscope: ["Tick what sounds right and skip the rest.", "Timing is flexible and agreed with you.", "The budget range is optional and never shown publicly."],
+  formscope: ["Tick what sounds right and skip the rest.", "Timing is flexible and agreed with you."],
   formnext: ["You receive a reference number straight away.", "We'll get back to you, then arrange a first call.", "A written proposal follows, with no obligation."],
   formdata: ["Seen only by the founders.", "Used only to reply and prepare a proposal, never sold.", "Your draft stays on your own device until you send it."],
   legal: ["Each document opens with an at-a-glance summary.", "Written against Kenyan law and meant to be read.", "Payment terms sit under Engagement and Payment."],

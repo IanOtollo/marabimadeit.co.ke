@@ -305,7 +305,7 @@ export const privacy: LegalDoc = {
         head: ["Category", "Examples", "Where it comes from"],
         rows: [
           ["Identity and contact", "Name, email address, telephone number, organisation, job title", "You, when you write to us, speak with us or sign an agreement"],
-          ["Project and enquiry details", "What you want built, an optional budget range, timelines, links to existing sites, and the project brief you complete on our Start a project page", "You"],
+          ["Project and enquiry details", "What you want built, timelines, links to existing sites, and the project brief you complete on our Start a project page", "You"],
           ["Contract and billing", "Billing name and address, invoices, payment references (M-Pesa transaction codes, bank transfer references), tax details you give us for invoicing", "You, and your bank or payment provider when you pay us"],
           ["Communications", "Emails, call notes, meeting recordings only with your agreement, and project messages", "You and us"],
           ["Technical and security", "IP address, browser and device type, pages requested, date and time, referring page, and error records", "Your browser, automatically, recorded in server logs"],

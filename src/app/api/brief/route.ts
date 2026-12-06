@@ -42,7 +42,6 @@ export async function POST(req: Request) {
     site: str(raw.site, 300),
     scope: Array.isArray(raw.scope) ? raw.scope.filter((x): x is string => typeof x === "string").slice(0, 20).map((x) => x.slice(0, 80)) : [],
     timing: str(raw.timing, 80),
-    budget: str(raw.budget, 80),
     notes: str(raw.notes, 3000),
   };
 
@@ -68,7 +67,6 @@ export async function POST(req: Request) {
         ["Existing site", d.site],
         ["Needs", d.scope.join(", ")],
         ["Timing", d.timing],
-        ["Budget", d.budget],
       ],
       sections: [
         { heading: "What they want to achieve", body: d.description },

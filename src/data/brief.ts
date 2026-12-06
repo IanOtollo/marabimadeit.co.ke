@@ -15,8 +15,6 @@ export const scopeOptions: Record<ServiceId, string[]> = {
 
 export const timingOptions = ["Flexible, no fixed date", "Within 2 months", "As soon as possible"];
 
-export const budgetOptions = ["Prefer to discuss", "Under KES 30,000", "KES 30,000 to 80,000", "KES 80,000 to 150,000", "KES 150,000 to 300,000", "KES 300,000 and above"];
-
 /** A realistic example for the description field, so nobody stares at a blank box. */
 export const examples: Record<ServiceId, string> = {
   websites: "We are a law firm in Westlands. We need a site that explains our practice areas and lets clients book a consultation.",
@@ -36,11 +34,10 @@ export type BriefData = {
   site: string;
   scope: string[];
   timing: string;
-  budget: string;
   notes: string;
 };
 
-export const emptyBrief: BriefData = { name: "", phone: "", email: "", org: "", service: "", description: "", site: "", scope: [], timing: "", budget: "", notes: "" };
+export const emptyBrief: BriefData = { name: "", phone: "", email: "", org: "", service: "", description: "", site: "", scope: [], timing: "", notes: "" };
 
 export const serviceLabel = (id: string) => serviceOptions.find((s) => s.id === id)?.label ?? "Not sure yet";
 
@@ -59,7 +56,6 @@ export function composeBrief(d: BriefData, ref?: string): string {
     d.site && `\nExisting site or page: ${d.site}`,
     d.scope.length ? `\nNeeds: ${d.scope.join(", ")}` : "",
     d.timing && `Timing: ${d.timing}`,
-    d.budget && `Budget: ${d.budget}`,
     d.notes && `\nNotes:\n${d.notes}`,
     "\nSource: marabimadeit.co.ke project brief",
   ];

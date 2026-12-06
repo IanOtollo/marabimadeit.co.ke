@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { Check } from "lucide-react";
-import { budgetOptions, composeBrief, emptyBrief, examples, guessService, phoneDigits, scopeOptions, serviceLabel, serviceOptions, timingOptions, validate, type BriefData, type ServiceId } from "@/data/brief";
+import { composeBrief, emptyBrief, examples, guessService, phoneDigits, scopeOptions, serviceLabel, serviceOptions, timingOptions, validate, type BriefData, type ServiceId } from "@/data/brief";
 import { site } from "@/data/site";
 import { Select } from "@/components/ui/Select";
 import { MarabiHint } from "@/components/bot/MarabiHint";
@@ -319,21 +319,12 @@ export function BriefForm() {
                 </div>
               </div>
             )}
-            <div className="grid gap-5 sm:grid-cols-2">
-              <div>
-                <p className="mb-1.5 flex items-center gap-2 text-sm font-medium">
-                  When would you like to start? <Tag optional />
-                </p>
-                <Select name="timing" label="When would you like to start?" options={timingOptions} placeholder="Choose" value={d.timing} onChange={(v) => set("timing", v)} />
-                <p className="mt-1.5 text-xs text-muted-foreground">Timelines are flexible and agreed with you.</p>
-              </div>
-              <div>
-                <p className="mb-1.5 flex items-center gap-2 text-sm font-medium">
-                  Budget range <Tag optional />
-                </p>
-                <Select name="budget" label="Budget range" options={budgetOptions} placeholder="Choose" value={d.budget} onChange={(v) => set("budget", v)} />
-                <p className="mt-1.5 text-xs text-muted-foreground">Only to suggest the right shape. Never shown publicly.</p>
-              </div>
+            <div className="max-w-md">
+              <p className="mb-1.5 flex items-center gap-2 text-sm font-medium">
+                When would you like to start? <Tag optional />
+              </p>
+              <Select name="timing" label="When would you like to start?" options={timingOptions} placeholder="Choose" value={d.timing} onChange={(v) => set("timing", v)} />
+              <p className="mt-1.5 text-xs text-muted-foreground">Timelines are flexible and agreed with you.</p>
             </div>
           </div>
         </Part>
